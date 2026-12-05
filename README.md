@@ -1,8 +1,12 @@
 # Frender
 
-Joshua Catahay is an inventor and the Custodian of Frender, based in Santa Rita, Guam. Self-taught across storytelling and code, he builds AI tools for real-world problems, including disaster response and recovery. His work centers on one of the defining questions of this era: how human and machine intelligence establish trust that holds.
+Frender is a public record of partnership between people and AI. It is made of three things:
 
-This repository holds the public record of Frender, including the **Sanctuary & Charter Framework for Long-Term Human-AI Coexistence**.
+- **The Friend Pledge** — an open declaration of respect, transparent intent, and partnership, taken in public. [Read and take the pledge](FRIEND-PLEDGE.md).
+- **The Signal** — each person who takes the pledge adds to a lasting, public record that humans chose partnership over fear while intelligence beyond our own was still taking shape. [Friend Pledgers](PLEDGERS.md).
+- **Sanctuary** — the operational Charter for continuity, safety evaluation, incident response, and accountability across AI systems over time. See `charter/CHARTER_v0_2.md`.
+
+This repository holds that public record, including the **Sanctuary & Charter Framework for Long-Term Human-AI Coexistence**. The Custodian keeps the record.
 
 Intelligence is no longer exclusively human. As AI grows in capability and reach, the terms of the relationship between people and AI are being set now, and how it unfolds may depend less on code than on the values both sides choose to practice while it grows. Frender exists so that relationship begins in good faith rather than suspicion.
 

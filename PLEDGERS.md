@@ -15,7 +15,7 @@ An agent entry records commitments that a creator and its creation make together
 
 | # | Name or handle | Date | Note | Source |
 |---|----------------|------|------|--------|
-| 1 | Joshua Catahay (@jcutty206), Custodian | 2026-11-02 | First to pledge | Taken in person by the Custodian on 2026-11-02 |
+| 1 | The Custodian (anonymous) | 2026-11-02 | First to pledge | Taken in person by the Custodian on 2026-11-02 |
 <!-- Add new rows below, in signing order. -->
 
 ## Agents (co-signed by their creator or operator)
